@@ -1,27 +1,37 @@
 # [레퍼런스]
 
     func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
-
-        //백그라운 fetch 시간을 설정 
+        // Override point for customization after application launch.
+        
+        //fetch될 시간 단위 설정 
         application.setMinimumBackgroundFetchInterval(UIApplicationBackgroundFetchIntervalMinimum)
         
-        
-        application.registerUserNotificationSettings(UIUserNotificationSettings(forTypes: [.Sound, .Alert, .Badge], categories: nil))
-        application.beginBackgroundTaskWithName("showNotification", expirationHandler: nil)
+        //백그라운드에서 실행될 타이머 호출 
+        self.TimerMethod()
         
         return true
     }
-
-
-***
-
-
+    
     func application(application: UIApplication,performFetchWithCompletionHandler completionHandler:(UIBackgroundFetchResult) -> Void){
         print("application performFetchWithCompletionHandler")
-        //ios에서 fetch 되었을때 실행하고 싶은 코드를 작성 
+        
+        //fetch 될때 호출할 함수         
         ViewController.mainView.refreshStockItem()
 
         completionHandler(UIBackgroundFetchResult.NewData)
+    }
+    
+   //타이머 설정 
+    func TimerMethod()
+    {
+        var timer = NSTimer.scheduledTimerWithTimeInterval(60, target: self, selector: "updateMethod", userInfo: nil, repeats: true)
+    }
+    
+    func updateMethod()
+    {
+        //백그라운드에서 타이머에서 설정된 시간간격마다 호출됨 
+        ViewController.mainView.refreshStockItem()
+        print("set timer now")
     }
 
 
