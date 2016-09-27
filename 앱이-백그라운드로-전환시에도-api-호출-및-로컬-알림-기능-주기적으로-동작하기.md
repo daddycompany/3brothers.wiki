@@ -1,15 +1,15 @@
 # [레퍼런스]
-`func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {`
-        `// Override point for customization after application launch.`
-        
-        `application.setMinimumBackgroundFetchInterval(UIApplicationBackgroundFetchIntervalMinimum)`
-        
-        
-        `application.registerUserNotificationSettings(UIUserNotificationSettings(forTypes: [.Sound, .Alert, .Badge], categories: nil))`
-        `application.beginBackgroundTaskWithName("showNotification", expirationHandler: nil)`
-        
-        `return true`
-    `}`
+> func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
+>         // Override point for customization after application launch.
+>         
+>         application.setMinimumBackgroundFetchInterval(UIApplicationBackgroundFetchIntervalMinimum)
+>         
+>         
+>         application.registerUserNotificationSettings(UIUserNotificationSettings(forTypes: [.Sound, .Alert, .Badge], categories: nil))
+>         application.beginBackgroundTaskWithName("showNotification", expirationHandler: nil)
+>         
+>         return true
+>     }
 
 
 # [참고 링크]
