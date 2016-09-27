@@ -6,8 +6,8 @@
         //fetch될 시간 단위 설정 
         application.setMinimumBackgroundFetchInterval(UIApplicationBackgroundFetchIntervalMinimum)
         
-        //백그라운드에서 실행될 타이머 호출 
-        self.TimerMethod()
+        //백그라운드로 진입시 task추가 
+        application.beginBackgroundTaskWithName("StockAlarm", expirationHandler: nil)
         
         return true
     }
@@ -21,20 +21,7 @@
         completionHandler(UIBackgroundFetchResult.NewData)
     }
     
-    //타이머 설정 
-    func TimerMethod()
-    {
-        var timer = NSTimer.scheduledTimerWithTimeInterval(60, target: self, selector: "updateMethod", userInfo: nil, repeats: true)
-    }
-    
-    func updateMethod()
-    {
-        //백그라운드에서 타이머에서 설정된 시간간격마다 호출됨 
-        ViewController.mainView.refreshStockItem()
-        print("set timer now")
-    }
-
-
+ 
 ***
 
     class ViewController: UIViewController {    
