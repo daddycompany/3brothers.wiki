@@ -35,6 +35,18 @@
     }
 
 
+***
+
+    class ViewController: UIViewController {    
+    static var mainView:ViewController!
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        ViewController.mainView = self
+    }
+    func refreshStockItem(){
+       //데이터 로드 및 UI변경
+    }
+}
 
 # [참고 링크]
 * https://www.raywenderlich.com/92428/background-modes-ios-swift-tutorial_
