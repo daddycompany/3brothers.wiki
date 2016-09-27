@@ -38,4 +38,4 @@
 # [참고 링크]
 * https://www.raywenderlich.com/92428/background-modes-ios-swift-tutorial_
 * http://avilos.codes/mobile/ios-swift/ios-swift-%EB%A9%80%ED%8B%B0%ED%83%9C%EC%8A%A4%ED%82%B9multitasking-%EB%B0%B1%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9Cbackground-%ED%8E%98%EC%B9%98fetch/
-
+* http://qiita.com/SatoTakeshiX/items/8e1489560444a63c21e7
