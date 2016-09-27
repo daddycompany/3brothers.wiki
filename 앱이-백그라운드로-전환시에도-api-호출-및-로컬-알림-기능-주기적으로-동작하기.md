@@ -16,7 +16,7 @@
 ***
 
 
-func application(application: UIApplication,performFetchWithCompletionHandler completionHandler:(UIBackgroundFetchResult) -> Void){
+    func application(application: UIApplication,performFetchWithCompletionHandler completionHandler:(UIBackgroundFetchResult) -> Void){
         print("application performFetchWithCompletionHandler")
         //ios에서 fetch 되었을때 실행하고 싶은 코드를 작성 
         ViewController.mainView.refreshStockItem()
