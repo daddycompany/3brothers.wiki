@@ -21,7 +21,7 @@
         completionHandler(UIBackgroundFetchResult.NewData)
     }
     
-   //타이머 설정 
+    //타이머 설정 
     func TimerMethod()
     {
         var timer = NSTimer.scheduledTimerWithTimeInterval(60, target: self, selector: "updateMethod", userInfo: nil, repeats: true)
