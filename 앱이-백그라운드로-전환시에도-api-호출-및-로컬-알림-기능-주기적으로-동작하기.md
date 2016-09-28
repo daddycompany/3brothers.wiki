@@ -52,4 +52,3 @@ NSURLSessions Background
 
 음원 재생을 통한 백그라운드 테스크 유지 라이브러리 
 * https://github.com/yarodevuci/backgroundTask
-* http://blog.dkaminsky.info/2013/01/27/keep-your-ios-app-running-in-background-forever/
